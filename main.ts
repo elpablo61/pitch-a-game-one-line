@@ -1,3 +1,6 @@
+// Pitch a Game in One Line — entry V10 (124 chars, within the 1–140 gate).
+// The program writes exactly one line to /output/entry.txt: the pitch itself.
+// No input, no clock, no randomness — the output is fully deterministic.
 import { writeFileSync, mkdirSync } from "node:fs";
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
